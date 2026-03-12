@@ -6,7 +6,7 @@ from typing import Type
 from pydantic import BaseModel, Field
 
 os.environ["OPENAI_API_KEY"] = "sk-fake-no-usar"
-os.environ["GROQ_API_KEY"] = "REMOVED"
+os.environ["GROQ_API_KEY"] = "" # AGREGAR API ANTHROPIC
 
 llm = LLM(
     model="groq/llama-3.1-8b-instant",
